@@ -1,5 +1,7 @@
 # Phiro Mock API
 
+> **Frontend:** the React app for this test is in [`frontend/`](frontend/). Setup, tests, start and stop steps are in [frontend/README.md](frontend/README.md).
+
 The mock backend for the Phiro frontend test: 10,000 assets (cursor pagination, filters,
 search), a 360° viewer (36 frames for every asset) and simulated long-running jobs.
 

@@ -10,3 +10,11 @@ services:
       interval: 10s
       timeout: 3s
       retries: 3
+
+  web:
+    build: ./frontend
+    ports:
+      - "${WEB_PORT:-3000}:80" # the frontend; nginx inside proxies /api and /img to the api service
+    depends_on:
+      api:
+        condition: service_healthy

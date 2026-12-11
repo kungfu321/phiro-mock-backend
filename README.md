@@ -1,5 +1,7 @@
 # Phiro Mock API
 
+> **Frontend:** the React app for this test lives in [`frontend/`](frontend/). Setup, tests, start and stop steps are in [frontend/README.md](frontend/README.md).
+
 Backend giả lập (Mock Backend) dùng để kiểm thử frontend Phiro: 10.000 assets (phân trang bằng cursor, bộ lọc, tìm kiếm), trình xem 360° (36 frame cho mỗi asset) và các job chạy lâu được mô phỏng.
 
 ## Cách chạy (Docker)

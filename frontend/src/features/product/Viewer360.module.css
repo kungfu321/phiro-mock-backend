@@ -1,0 +1,10 @@
+.hint {
+  animation: hint-fade 600ms ease-out both;
+}
+
+@keyframes hint-fade {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}

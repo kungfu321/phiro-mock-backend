@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "react", "jsx-a11y", "import", "vitest"],
+  "categories": {
+    "correctness": "error",
+    "suspicious": "warn"
+  },
+  "ignorePatterns": ["dist"],
+  "rules": {
+    "react-hooks/rules-of-hooks": "error",
+    "react-hooks/exhaustive-deps": "error",
+    // The automatic JSX runtime is used, so React does not need to be in scope.
+    "react/react-in-jsx-scope": "off",
+    // Only for the React Compiler, which this app does not use (TanStack Virtual is flagged).
+    "react/incompatible-library": "off",
+    // The virtualised grid, the canvas viewer and the progress bar need ARIA roles on divs.
+    "jsx-a11y/prefer-tag-over-role": "off",
+    "vitest/require-mock-type-parameters": "off",
+    "import/no-unassigned-import": ["warn", { "allow": ["**/*.css", "@testing-library/jest-dom/vitest"] }]
+  }
+}
